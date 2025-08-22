@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/1254056e94.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <h1>Hi, I'm <span>AKHIL CHILUKURI</span></h1>
+            </div>
+        </div>
+    </div>
+<!-------------------about----------------->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/user.png">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I'm a B.Tech 2nd-year student with a strong interest in software development, data analysis, and full-stack web technologies. I’ve completed a Full Stack Development internship at CodTech IT Solutions Pvt. Ltd., where I worked on building interactive and responsive web applications.
+
+My technical skills span across Python, Java, SQL, HTML, CSS, JavaScript, React, PHP, Bootstrap, and Docker.
+I’m passionate about building real-world projects that enhance my problem-solving abilities and showcase my skills. I'm also focused on preparing for high-paying data analyst roles by continuously improving my knowledge of data structures, algorithms, and data-handling libraries like Pandas.
+
+                </p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experinece</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                     <p class="tab-links" onclick="opentab('certifications')">Certifications</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Java</span><br>obj oriented prog.</li>
+                         <li><span>Web Development</span><br>Web App Developement</li>
+                          <li><span>DBMS</span><br>SQL</li>
+                    </ul>
+                </div>
+                 <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>mar-apr(2025)</span><br>Intern at codTech IT Solutions, Hastinapuram, Hyderabad
+                        </li>
+                
+                    </ul>
+                </div>
+                 <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2021</span><br>MMHS, Nizamabad.</li>
+                         <li><span>2023</span><br>Sri Chaitanya, Hyderabad.</li>
+                          <li><span>2027</span><br>IARE, Hyderabad.</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="certifications">
+                    <ul>
+                        <li><span>2024</span><br>Python certification, UDEMY.</li>
+                        <li><span>2025</span><br>Java using OOP, NPTEL.</li>
+                        <li><span>2025</span><br>cloud computing certification, AWS.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--------------services----------->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Design</h2>
+                <p>As a passionate web designer, I specialize in creating clean, responsive, and user-focused websites </p>
+                <a href="https://en.wikipedia.org/wiki/Web_design">learn more</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-java"></i>
+                <h2>Java-Based Implementation</h2>
+                <p>Building dynamic features with Java, I deliver efficient, well-structured solutions tailored to client needs</p>
+                <a href="https://www.ibm.com/docs/en/wm-api-control-plane-saas/11.1.0?topic=approaches-java-based-implementation">learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-star"></i>
+                <h2>Speciality</h2>
+                <p> I also provide website optimization, maintenance, and support for small-scale full-stack development.</p>
+                <a href="https://www.geeksforgeeks.org/blogs/what-is-full-stack-development/">learn more</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!----------porfolio------------------- -->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/work-1.png">
+                <div class="layer">
+                    <h3>Event Resgistration System</h3>
+                    <p>It allows users to register for events, such as workshops, conferences, webinars, or social gatherings.
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </p>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work-2.png">
+                <div class="layer">
+                    <h3>Personal Portfolio</h3>
+                    <p>an excellent way to showcase your skills, projects, resume, and contact information.
+                    <a href="http://127.0.0.1:5500/index.html#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>  
+                    </p>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work-3.png">
+                <div class="layer">
+                    <h3>Phone nummber Tracker</h3>
+                    <p>A Phone Number Tracker is a tool or project that can retrieve general information about a phone number.
+                     <a href="file:///C:/Users/akhil/OneDrive/Desktop/projects/phoneTracker/mylocation.html"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>   
+                    </p>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+    </div>
+</div>
+<!-----------------content-------------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact me</h1>
+                <p><i class="fa-solid fa-envelope"></i>akhilchilukuri556@gmal.com</p>
+                <p><i class="fa-solid fa-phone"></i>9030769556</p>
+                <div class="socail-icons">
+                    <a href=""><i class="fa-brands fa-square-facebook"></i></a>
+                    <a href="https://x.com/Akhil7825050028?t=DDV_L1hbVo8FzRfT7cHqfQ&s=09"><i class="fa-brands fa-square-x-twitter"></i></i></a>
+                    <a href="https://www.linkedin.com/in/akhilchilukuri7/"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/akhil_.patel__?igsh=MTBrZ3ZvcjNncWpidA=="><i class="fa-brands fa-square-instagram"></i></a>
+                </div>
+                <a href="images/Student_CV.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>copyright Akhil. Made with <i class="fa-solid fa-heart"></i> by Easy Tutorials</p>
+    </div>
+</div>
+
+
+<script>
+    var tablinks=document.getElementsByClassName("tab-links")
+    var tabcontents=document.getElementsByClassName("tab-contents")
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>    
+<script>
+    var sidemenu=document.getElementById("sidemenu");
+    function openmenu(){
+        sidemenu.style.right="0";
+    }
+    function closemenu(){
+        sidemenu.style.right="-2";
+    }
+</script>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbw05q9o3tf5ZSGJtmq8wlyIn8q_vUG-gVBo49K5pBAVspjroEHwytGb_DQI0Fr9GIAK/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg= document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML="Message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML=""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html> 
